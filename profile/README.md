@@ -7,8 +7,8 @@
 
 <p align="center"><b>Play R.E.P.O. with friends on a server you control.</b></p>
 
-R.E.P.O. runs every online game through Photon Cloud, even when friends sit on the same network. Haulnet is a free,
-open-source mod that lets the game live on your own PC, on a Haulnet server or on any server by address instead.
+R.E.P.O. sends every online game through Photon Cloud, even when friends sit on the same network. Haulnet is a free,
+open-source mod that connects the players through your own PC, a Haulnet server or any server by address instead.
 No Photon account, no admin rights, and until you pick Haulnet the game plays exactly as without the mod.
 
 **Who it is for**
